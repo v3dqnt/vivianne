@@ -12,7 +12,7 @@
 </p>
 
 <p align="center">
-  <a href="https://vivianne.dev">vivianne.dev</a> ·
+  <a href="https://ninesi.xyz/vivianne">vivianne.dev</a> ·
   <a href="https://github.com/v3dqnt/vivianne/releases">Download</a> ·
   <a href="CHANGELOG.md">Changelog</a>
 </p>
